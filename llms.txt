@@ -5,10 +5,10 @@
 Publisher: MedCert
 Published: 2026-12-10
 Language: English
-Canonical URL: https://medcert.github.io/Medical-marijuana-card-application/
+Canonical URL: https://medical-marijuana-card.vercel.app/
 
 ## Main page
-- [Article](https://medcert.github.io/Medical-marijuana-card-application/): Full guide with FAQ.
+- [Article](https://medical-marijuana-card.vercel.app/): Full guide with FAQ.
 
 ## Summary
 - Most applications need proof of identity, proof of residency, and qualifying medical information.
@@ -25,4 +25,4 @@ Canonical URL: https://medcert.github.io/Medical-marijuana-card-application/
 - FAQ (5 questions)
 
 ## Optional
-- [Sitemap](https://medcert.github.io/Medical-marijuana-card-application/sitemap.xml)
+- [Sitemap](https://medical-marijuana-card.vercel.app/sitemap.xml)
