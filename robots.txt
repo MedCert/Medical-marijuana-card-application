@@ -11,4 +11,4 @@ Allow: /
 User-agent: Google-Extended
 Allow: /
 
-Sitemap: https://medcert.github.io/Medical-marijuana-card-application/sitemap.xml
+Sitemap: https://medical-marijuana-card.vercel.app/sitemap.xml
