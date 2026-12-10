@@ -1,0 +1,28 @@
+# What Documents Are Needed for a Medical Card Application
+
+> A plain-language guide to the documents commonly required for a medical card application in the United States: proof of identity, proof of residency, and medical records or physician certification, plus optional extras and a preparation checklist.
+
+Publisher: MedCert
+Published: 2026-12-10
+Language: English
+Canonical URL: https://medcert.github.io/Medical-marijuana-card-application/
+
+## Main page
+- [Article](https://medcert.github.io/Medical-marijuana-card-application/): Full guide with FAQ.
+
+## Summary
+- Most applications need proof of identity, proof of residency, and qualifying medical information.
+- Some states also ask for a Social Security or tax ID number, a passport-style photo, caregiver or parental documents, name-change records, income or benefit proof, or immigration documents.
+- Documents should be current, readable, and match the name on the application.
+- Requirements differ by state; always confirm with the local health department or licensing agency.
+
+## Topics covered
+- Why documents matter
+- Proof of identity, proof of residency, medical records or physician certification
+- Social Security or tax ID, passport-style photo, caregiver or parental documents
+- Change of name, income or benefit, and immigration or citizenship documents
+- How to prepare documents, common mistakes, final steps before submission
+- FAQ (5 questions)
+
+## Optional
+- [Sitemap](https://medcert.github.io/Medical-marijuana-card-application/sitemap.xml)
